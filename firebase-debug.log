@@ -1,0 +1,76 @@
+[debug] [2026-01-29T17:58:08.918Z] ----------------------------------------------------------------------
+[debug] [2026-01-29T17:58:08.921Z] Command:       C:\nvm4w\nodejs\node.exe C:\nvm4w\nodejs\node_modules\firebase-tools\lib\bin\firebase.js deploy --non-interactive --only hosting
+[debug] [2026-01-29T17:58:08.921Z] CLI Version:   15.4.0
+[debug] [2026-01-29T17:58:08.921Z] Platform:      win32
+[debug] [2026-01-29T17:58:08.921Z] Node Version:  v22.0.0
+[debug] [2026-01-29T17:58:08.921Z] Time:          Thu Jan 29 2026 23:28:08 GMT+0530 (India Standard Time)
+[debug] [2026-01-29T17:58:08.922Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-01-29T17:58:08.924Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2026-01-29T17:58:54.749Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-29T17:58:54.749Z] > authorizing via signed-in user (tamiltiger1439@gmail.com)
+[debug] [2026-01-29T17:58:54.749Z] [iam] checking project flowtrack-256-d2848 for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-01-29T17:58:54.750Z] Checked if tokens are valid: false, expires at: 1769623918058
+[debug] [2026-01-29T17:58:54.751Z] Checked if tokens are valid: false, expires at: 1769623918058
+[debug] [2026-01-29T17:58:54.751Z] > refreshing access token with scopes: []
+[debug] [2026-01-29T17:58:54.755Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-01-29T17:58:54.755Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-01-29T17:58:54.964Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-01-29T17:58:54.965Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-01-29T17:58:54.989Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/flowtrack-256-d2848:testIamPermissions [none]
+[debug] [2026-01-29T17:58:54.989Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/flowtrack-256-d2848:testIamPermissions x-goog-quota-user=projects/flowtrack-256-d2848
+[debug] [2026-01-29T17:58:54.989Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/flowtrack-256-d2848:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-01-29T17:58:55.481Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2026-01-29T17:58:55.481Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
+[debug] [2026-01-29T17:58:56.665Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/flowtrack-256-d2848:testIamPermissions 200
+[debug] [2026-01-29T17:58:56.665Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/flowtrack-256-d2848:testIamPermissions {}
+[debug] [2026-01-29T17:58:56.665Z] [iam] error while checking permissions, command may fail: Authorization failed. This account is missing the following required permissions on project flowtrack-256-d2848:
+
+  firebase.projects.get
+  firebasehosting.sites.update
+[debug] [2026-01-29T17:58:56.666Z] Checked if tokens are valid: true, expires at: 1769713133965
+[debug] [2026-01-29T17:58:56.666Z] Checked if tokens are valid: true, expires at: 1769713133965
+[debug] [2026-01-29T17:58:56.666Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/flowtrack-256-d2848 [none]
+[debug] [2026-01-29T17:58:57.363Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/flowtrack-256-d2848 403
+[debug] [2026-01-29T17:58:57.363Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/flowtrack-256-d2848 {"error":{"code":403,"message":"The caller does not have permission","status":"PERMISSION_DENIED"}}
+[debug] [2026-01-29T17:58:57.364Z] Request to https://firebase.googleapis.com/v1beta1/projects/flowtrack-256-d2848 had HTTP Error: 403, The caller does not have permission
+[debug] [2026-01-29T17:58:57.508Z] FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/flowtrack-256-d2848 had HTTP Error: 403, The caller does not have permission
+    at responseToError (C:\Users\ASUS\AppData\Local\nvm\v22.0.0\node_modules\firebase-tools\lib\responseToError.js:53:12)
+    at RetryOperation._fn (C:\Users\ASUS\AppData\Local\nvm\v22.0.0\node_modules\firebase-tools\lib\apiv2.js:325:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+[error] 
+[error] Error: Failed to get Firebase project flowtrack-256-d2848. Please make sure the project exists and your account has permission to access it.
+[debug] [2026-01-29T17:59:01.074Z] ----------------------------------------------------------------------
+[debug] [2026-01-29T17:59:01.077Z] Command:       C:\nvm4w\nodejs\node.exe C:\nvm4w\nodejs\node_modules\firebase-tools\lib\bin\firebase.js deploy --only hosting
+[debug] [2026-01-29T17:59:01.077Z] CLI Version:   15.4.0
+[debug] [2026-01-29T17:59:01.077Z] Platform:      win32
+[debug] [2026-01-29T17:59:01.077Z] Node Version:  v22.0.0
+[debug] [2026-01-29T17:59:01.078Z] Time:          Thu Jan 29 2026 23:29:01 GMT+0530 (India Standard Time)
+[debug] [2026-01-29T17:59:01.078Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-01-29T17:59:03.100Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-29T17:59:03.101Z] > authorizing via signed-in user (tamiltiger1439@gmail.com)
+[debug] [2026-01-29T17:59:03.101Z] [iam] checking project flowtrack-256-d2848 for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-01-29T17:59:03.102Z] Checked if tokens are valid: true, expires at: 1769713133965
+[debug] [2026-01-29T17:59:03.102Z] Checked if tokens are valid: true, expires at: 1769713133965
+[debug] [2026-01-29T17:59:03.104Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/flowtrack-256-d2848:testIamPermissions [none]
+[debug] [2026-01-29T17:59:03.104Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/flowtrack-256-d2848:testIamPermissions x-goog-quota-user=projects/flowtrack-256-d2848
+[debug] [2026-01-29T17:59:03.104Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/flowtrack-256-d2848:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-01-29T17:59:04.806Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/flowtrack-256-d2848:testIamPermissions 200
+[debug] [2026-01-29T17:59:04.806Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/flowtrack-256-d2848:testIamPermissions {}
+[debug] [2026-01-29T17:59:04.807Z] [iam] error while checking permissions, command may fail: Authorization failed. This account is missing the following required permissions on project flowtrack-256-d2848:
+
+  firebase.projects.get
+  firebasehosting.sites.update
+[debug] [2026-01-29T17:59:04.807Z] Checked if tokens are valid: true, expires at: 1769713133965
+[debug] [2026-01-29T17:59:04.807Z] Checked if tokens are valid: true, expires at: 1769713133965
+[debug] [2026-01-29T17:59:04.808Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/flowtrack-256-d2848 [none]
+[debug] [2026-01-29T17:59:05.474Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/flowtrack-256-d2848 403
+[debug] [2026-01-29T17:59:05.474Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/flowtrack-256-d2848 {"error":{"code":403,"message":"The caller does not have permission","status":"PERMISSION_DENIED"}}
+[debug] [2026-01-29T17:59:05.476Z] Request to https://firebase.googleapis.com/v1beta1/projects/flowtrack-256-d2848 had HTTP Error: 403, The caller does not have permission
+[debug] [2026-01-29T17:59:05.619Z] FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/flowtrack-256-d2848 had HTTP Error: 403, The caller does not have permission
+    at responseToError (C:\Users\ASUS\AppData\Local\nvm\v22.0.0\node_modules\firebase-tools\lib\responseToError.js:53:12)
+    at RetryOperation._fn (C:\Users\ASUS\AppData\Local\nvm\v22.0.0\node_modules\firebase-tools\lib\apiv2.js:325:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+[error] 
+[error] Error: Failed to get Firebase project flowtrack-256-d2848. Please make sure the project exists and your account has permission to access it.
